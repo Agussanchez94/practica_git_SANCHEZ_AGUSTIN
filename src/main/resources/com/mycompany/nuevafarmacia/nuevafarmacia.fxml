@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="544.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.nuevafarmacia.nuevafarmaciaController">
+   <children>
+      <ListView fx:id="lista" layoutX="129.0" layoutY="245.0" prefHeight="200.0" prefWidth="342.0" />
+      <Button layoutX="144.0" layoutY="196.0" mnemonicParsing="false" onAction="#agregar" text="Agregar" />
+      <Button layoutX="263.0" layoutY="176.0" mnemonicParsing="false" onAction="#modificar" text="Modificar" />
+      <Button layoutX="387.0" layoutY="196.0" mnemonicParsing="false" onAction="#eliminar" text="Eliminar" />
+      <TextField fx:id="txtNombre" layoutX="34.0" layoutY="13.0" promptText="Nombre comercial" />
+      <TextField fx:id="txtDosis" layoutX="220.0" layoutY="13.0" promptText="Dosis" />
+      <ComboBox fx:id="cbxTipo" layoutX="34.0" layoutY="79.0" onAction="#tipo" prefWidth="150.0" promptText="Tipo" />
+      <ComboBox fx:id="cbxObjetivo" layoutX="225.0" layoutY="106.0" prefWidth="150.0" promptText="Objetivo" />
+      <ComboBox fx:id="cbxReceta" layoutX="225.0" layoutY="53.0" prefWidth="150.0" promptText="Requiere receta" />
+      <Label fx:id="lblMensaje" alignment="CENTER" contentDisplay="CENTER" layoutX="282.0" layoutY="147.0" />
+      <Button layoutX="239.0" layoutY="210.0" mnemonicParsing="false" onAction="#guardarCambios" text="Guardar cambios" />
+      <DatePicker fx:id="dpFecha" layoutX="392.0" layoutY="14.0" />
+   </children>
+</AnchorPane>
